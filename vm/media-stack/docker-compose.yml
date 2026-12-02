@@ -56,7 +56,7 @@ services:
       retries: 3
 
   bazarr:
-    image: lscr.io/linuxserver/bazarr:latest@sha256:e1f05f60dada5f7bc83c52037e222a34c26ad04339c22ea685de680ddcd58487
+    image: lscr.io/linuxserver/bazarr:latest@sha256:77e30b8d0b2c2c5e23b011bb14b37ca590f17627bf2f0b4852323a3e6acd3ec6
     container_name: bazarr
     environment:
       - PUID=1000
