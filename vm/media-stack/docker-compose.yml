@@ -108,7 +108,7 @@ services:
       retries: 3
 
   ytdl-sub:
-    image: ghcr.io/jmbannon/ytdl-sub:latest@sha256:a7a8a454be507efb0b764be6f92e0549db4325faf2b0fbf66805992aac0e48e9
+    image: ghcr.io/jmbannon/ytdl-sub:latest@sha256:61ddb90290477a0999bf74918c08394148d73173d280e8320387d11f604deecd
     container_name: ytdl-sub
     environment:
       - PUID=1000
