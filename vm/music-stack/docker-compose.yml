@@ -42,7 +42,7 @@ services:
       - "8686:8686"
 
   lidify:
-    image: thewicklowwolf/lidify:latest@sha256:958eaddeef8195470b974ee03512d9a5c31ad2af3167f7824448fb026fa9c94a
+    image: thewicklowwolf/lidify:latest@sha256:bfb14bb35be9a0145c15e3960303b71106c1305aa744026678ccf398960ec460
     container_name: lidify
     restart: unless-stopped
     user: "1000:1000"
