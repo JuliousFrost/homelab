@@ -1,6 +1,6 @@
 services:
   syncthing:
-    image: ghcr.io/linuxserver/syncthing:latest@sha256:cec9b511a473cf622ce30c50646365df3277798b12f59829e1713ba6c263074d
+    image: ghcr.io/linuxserver/syncthing:latest@sha256:1c9a0bc82dcbdde972fa092718673f507c4bb9a23a584d14329333674b9f58a9
     container_name: syncthing
     environment:
       - PUID=1000
